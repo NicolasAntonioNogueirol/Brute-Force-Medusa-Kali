@@ -1,0 +1,14 @@
+123456
+password
+admin
+root
+msfadmin
+12345678
+qwerty
+abc123
+letmein
+service
+test
+123456789
+password123
+senha123

@@ -1,0 +1,10 @@
+administrator
+admin
+msfadmin
+user
+guest
+service
+backup
+root
+operator
+suporte

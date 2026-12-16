@@ -1,0 +1,8 @@
+# Saídas de execução (geradas no lab)
+enum4_output.txt
+*.log
+*.tmp
+
+# Sistema
+.DS_Store
+Thumbs.db

